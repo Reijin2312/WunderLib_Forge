@@ -1,7 +1,7 @@
 modLoader="javafml"
 loaderVersion="[47,)"
 license="MIT"
-issueTrackerURL="https://github.com/quiqueck/wunderlib/issues"
+issueTrackerURL="https://github.com/Reijin2312/WunderLib_Forge/issues"
 
 [[mods]]
 modId="${mod_id}"
@@ -9,7 +9,7 @@ version="${version}"
 displayName="${mod_name}"
 description="Another Utility Library"
 authors="Quiqueck, Raijin2312"
-displayURL="https://github.com/quiqueck/wunderlib"
+displayURL="https://modrinth.com/mod/wunderlib-forge"
 logoFile="assets/wunderlib/icon.png"
 
 [[dependencies.${mod_id}]]
