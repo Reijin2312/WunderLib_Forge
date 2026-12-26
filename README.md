@@ -1,43 +1,25 @@
-[![](https://jitpack.io/v/quiqueck/WunderLib.svg)](https://jitpack.io/#quiqueck/WunderLib)
+# WunderLib: Before Dawn
 
-# WunderLib
+An independently maintained port of WunderLib for **Minecraft 1.20.1**.
 
-WunderLib is a library mod mainly focused on UI and Math, MC 1.19
+A shared library for configuration, user interfaces, math, and networking.
 
-## Importing:
+[Modrinth](https://modrinth.com/mod/wunderlib-forge) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/wunderlib-forge) · [Issues](https://github.com/Reijin2312/WunderLib_Forge/issues)
 
-You can easily include WunderLib as an internal Dependency by adding the following to your `build.gradle`:
+## Supported versions
 
-```
-repositories {
-    ...
-    maven { url 'https://jitpack.io' } 
-}
-```
+| Minecraft | Java | Forge source | Fabric source |
+| --- | --- | --- | --- |
+| 1.20.1 | 17 | [`main`](https://github.com/Reijin2312/WunderLib_Forge/tree/main) | [`fabric-1.20.1`](https://github.com/Reijin2312/WunderLib_Forge/tree/fabric-1.20.1) |
 
-```
-dependencies {
-    ...
-    modImplementation "com.github.quiqueck:WunderLib:${project.wunderlib_version}"
-    include "com.github.quiqueck:WunderLib:${project.wunderlib_version}"
-}
-```
+Get the file for your loader from [Modrinth](https://modrinth.com/mod/wunderlib-forge/versions) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/wunderlib-forge/files). For Quilt, choose a file that explicitly lists Quilt.
 
-The `include` line will bundle the lib with your mod, so users will not have to download it separately.
-You should also add a dependency to `fabirc.mod.json`. WunderLib uses Semantic versioning, so adding the dependency as
-follows should respect that and ensure that your mod is not loaded with an incompatible version of WunderLib:
+For newer Minecraft versions, see [WunderLib: New Dawn](https://github.com/Reijin2312/WunderLib-New-Dawn).
 
-```
-"depends": {
-  ...
-  "wunderlib": ["1.0.x", ">1.0.0"]
-}
-```
+## Build from source
 
-In this example `1.0.1` is the WunderLib Version you are building against.
+Use Java 17 and check out the matching source branch above. Run `./gradlew build` (`gradlew.bat build` on Windows). The JAR is written to `build/libs`.
 
-## Building:
+## Credits and license
 
-* Clone repo
-* Run command line in folder: gradlew build
-* Mod .jar will be in ./build/libs
+Based on [the original WunderLib project](https://github.com/quiqueck/WunderLib) by the BetterX team and contributors. See [LICENSE](LICENSE) for code licensing.
